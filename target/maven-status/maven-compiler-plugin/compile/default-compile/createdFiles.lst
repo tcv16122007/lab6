@@ -1,0 +1,13 @@
+com\lab6\servlet\Random10Servlet.class
+com\lab6\servlet\VideosByFavoriteStatusServlet.class
+com\lab6\servlet\VideosByUserServlet.class
+com\lab6\servlet\VideosByKeywordServlet.class
+com\lab6\entity\Favorite.class
+com\lab6\servlet\ReportServlet.class
+com\lab6\entity\Report.class
+com\lab6\servlet\UsersByVideoServlet.class
+com\lab6\util\JpaUtil.class
+com\lab6\entity\Video.class
+com\lab6\filter\EncodingFilter.class
+com\lab6\servlet\FavoriteByYearServlet.class
+com\lab6\entity\User.class
